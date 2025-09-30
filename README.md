@@ -1,6 +1,6 @@
-# 🚌 MyBusRouting - Real-Time School Bus Tracking App
+# 🚌 Bus-Routing - Real-Time School Bus Tracking App
 
-Welcome to **MyBusRouting**! 🚍 This Flutter project is designed to improve **student safety** and offer **peace of mind** to parents by enabling real-time school bus tracking, powered with **Google Maps** and built using **GetX State Management**.
+Welcome to **Bus-Routing**! 🚍 This Flutter project is designed to improve **student safety** and offer **peace of mind** to parents by enabling real-time school bus tracking, powered with **Google Maps** and built using **GetX State Management**.
 
 ---
 
@@ -24,7 +24,7 @@ Welcome to **MyBusRouting**! 🚍 This Flutter project is designed to improve **
 
 * 🕒 **Arrival Time Alerts** – The app notifies parents when the bus is nearing their stop, helping them plan accordingly and avoid long waits.
 
-* 📊 **Optimized Routing** – MyBusRouting.com provides a powerful backend to generate **optimized routes**:
+* 📊 **Optimized Routing** – Bus-Routing.com provides a powerful backend to generate **optimized routes**:
 
   * Handles multiple schools, buses, and stops simultaneously.
   * Supports different bell times on different days.
@@ -45,11 +45,10 @@ Welcome to **MyBusRouting**! 🚍 This Flutter project is designed to improve **
 
 ## 📷 Screenshots
 
-<img src="assets/img/phome.png" alt="Parent Home" width="100"/>
-<img src="assets/img/home.png" alt="Home" width="100"/>
-<img src="assets/img/child.png" alt="Child" width="100"/>
-<img src="assets/img/address.png" alt="Address" width="100"/>
-<img src="assets/img/chat.png" alt="Chat" width="100"/>
+| Parent Home | Home | Child | Address | Chat |
+|------------|------|-------|--------|------|
+| <img src="assets/img/phome.png" alt="Parent Home" width="100"/> | <img src="assets/img/home.png" alt="Home" width="100"/> | <img src="assets/img/child.png" alt="Child" width="100"/> | <img src="assets/img/address.png" alt="Address" width="100"/> | <img src="assets/img/chat.png" alt="Chat" width="100"/> |
+
 
 ---
 
@@ -69,6 +68,6 @@ If you’d like to suggest a feature or report a bug, please open an issue or em
 
 ##  Acknowledgments
 
-Thank you for checking out **MyBusRouting**! 💼🚀
+Thank you for checking out **Bus-Routing**! 💼🚀
 
 Let’s build safer schools and better transport systems together. ❤️
