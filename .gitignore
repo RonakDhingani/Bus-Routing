@@ -1,0 +1,57 @@
+# -----------------------------
+# Hide everything inside lib/, android/, ios/ (only show folders)
+# -----------------------------
+
+# Keep folder structure
+!lib/
+!lib/app/
+!lib/app/modules/
+!lib/app/modules/driver/
+!lib/app/modules/parent/
+!lib/routes/
+!lib/services/
+!lib/theme/
+!lib/utils/
+!lib/widgets/
+
+!android/
+!ios/
+
+# Ignore all files in those folders
+lib/*
+lib/app/*
+lib/app/modules/*
+lib/app/modules/driver/*
+lib/app/modules/parent/*
+lib/routes/*
+lib/services/*
+lib/theme/*
+lib/utils/*
+lib/widgets/*
+
+android/*
+ios/*
+
+# -----------------------------
+# Keep placeholders so folders are tracked
+# -----------------------------
+!lib/.gitkeep
+!lib/app/.gitkeep
+!lib/app/modules/.gitkeep
+!lib/app/modules/driver/.gitkeep
+!lib/app/modules/parent/.gitkeep
+!lib/routes/.gitkeep
+!lib/services/.gitkeep
+!lib/theme/.gitkeep
+!lib/utils/.gitkeep
+!lib/widgets/.gitkeep
+!android/.gitkeep
+!ios/.gitkeep
+
+# -----------------------------
+# Allow all other project files
+# -----------------------------
+!README.md
+!.gitignore
+!pubspec.yaml
+!assets/**
